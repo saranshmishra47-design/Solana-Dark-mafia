@@ -1,0 +1,8 @@
+.env
+*.env
+data/
+*.log
+*.session
+state.json
+__pycache__/
+.venv/

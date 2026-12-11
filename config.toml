@@ -1,0 +1,19 @@
+# Project Dark Mafia - settings (PAPER ONLY: no real money, no wallet, no keys)
+mode = "paper"
+preset = "max_probability"     # safest preset: fewer trades, stronger signals
+
+budget_sol = 1.0               # pretend money
+base_size_sol = 0.1
+max_size_sol = 0.2
+max_open_positions = 5
+daily_loss_limit_sol = 0.2
+
+# Wallets you want to copy. Leave empty and the bot finds good wallets itself.
+leader_wallets = []
+
+daily_summary_hour_ist = 9
+
+# Optional extras (sab .env se aate hain, yahan kuch mat likho):
+#   ANTHROPIC_API_KEY  -> AI analyst (paisa lagta hai, roz max ai_daily_budget_usd)
+#   JUP_API_KEY        -> Jupiter ki key (khaali ho to free quote)
+# Bot ke sujhaye badlav tabhi lagte hain jab tum Telegram pe /approve likho.
